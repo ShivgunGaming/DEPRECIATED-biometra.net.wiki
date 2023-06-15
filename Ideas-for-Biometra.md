@@ -5,7 +5,7 @@
 ***
 
 
-> While building Biometra, try to get Biometra live in the Chrome Extension Store to verify and for users to test out the dApp, this will,
+> While building Biometra, try to get Biometra live in the Chrome Extension Store to verify and for users to test out the dApp, this will:
 
 > Make changes to Biometra.
 
