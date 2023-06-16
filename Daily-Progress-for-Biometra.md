@@ -15,10 +15,14 @@
 
 * Made pull requests showing the changes.
 
-* Made Biometra as an extension.
+* Made Biometra as an extension 🪟
 
 * Verified all the functionality in Biometra so far.
 
 * Diagramed how the frontend will look like for the Biometric authentication.
 
 > Will separate biometric authentication into different components, will be similar to CreateAccount and RecoverAccount components.
+
+# 16/06/23
+
+* Verified extension version of Biometra 
