@@ -23,6 +23,8 @@
 
 > Will separate biometric authentication into different components, will be similar to CreateAccount and RecoverAccount components.
 
-# 16/06/23
+# 16/06/23:
+
+***
 
 * Verified extension version of Biometra 
