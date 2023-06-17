@@ -39,4 +39,6 @@
 
 * Researched on how to upload Biometra as a chrome extension on the Chrome Store
 
+> Soon MVP of Biometra will be released, before 23rd June
+
 * Published a Medium article talking about the difference
