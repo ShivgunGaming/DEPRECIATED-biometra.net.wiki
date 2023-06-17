@@ -39,4 +39,4 @@
 
 * Researched on how to upload Biometra as a chrome extension on the Chrome Store
 
-* Going to make a Medium article
+* Published a Medium article talking about the difference
