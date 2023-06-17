@@ -42,3 +42,5 @@
 > Soon MVP of Biometra will be released, before 23rd June
 
 * Published a Medium article talking about the difference
+
+> Article is pulished, called Biometra | The Difference
