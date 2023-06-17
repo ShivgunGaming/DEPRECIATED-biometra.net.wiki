@@ -28,3 +28,15 @@
 ***
 
 * Verified extension version of Biometra 
+
+# 17/06/23:
+
+***
+
+* Refactored codebase
+
+> Refactored CreateAccount, RecoverAccount and Home components
+
+* Researched on how to upload Biometra as a chrome extension on the Chrome Store
+
+* Going to make a Medium article
