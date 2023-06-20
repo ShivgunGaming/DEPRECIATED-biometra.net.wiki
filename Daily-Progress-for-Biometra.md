@@ -44,3 +44,11 @@
 * Published a Medium article talking about the difference
 
 > Article is pulished, called Biometra | The Difference
+
+#19 - 20/06/23
+
+***
+
+* Finished work on dark mode feature 🌙
+
+* Biometra is ready for production
