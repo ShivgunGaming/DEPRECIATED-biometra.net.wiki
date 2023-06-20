@@ -45,7 +45,7 @@
 
 > Article is pulished, called Biometra | The Difference
 
-#19 - 20/06/23
+# 19 - 20/06/23:
 
 ***
 
