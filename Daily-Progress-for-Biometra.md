@@ -52,3 +52,11 @@
 * Finished work on dark mode feature 🌙
 
 * Biometra is ready for production
+
+# 24/06/23
+
+***
+
+* Updated Input Fields
+
+* Made Biometra documentation
