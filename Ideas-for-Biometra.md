@@ -1,6 +1,6 @@
 ![](https://user-images.githubusercontent.com/102505925/241879183-179994e2-0fd7-4d72-b146-3b7943ea9d19.png)
 
-## Get Biometra Live - Get live by 23rd June
+## Get Biometra Live - Get live by Q3 2023
 
 ***
 
@@ -12,3 +12,13 @@
 > Users can decide if it is good and what features the users want and need in Biometra.
 
 > Improve the UI and improve Biometra in general.
+
+## Make Biometra Documentation - Finished on 24/06/2023
+
+> Finished work on Biometra documentation
+
+> Made Biometra MVP documentation
+
+> Made Biometra roadmap
+
+> Made Biometra main documentation explaining all the features
