@@ -59,7 +59,7 @@
 
 * Updated Input Fields
 
-* Made Biometra documentation ( Wiki, ReadMe & Atlassian
+* Made Biometra documentation ( Wiki, ReadMe & Atlassian )
 
 * Submitted Biometra (test version) for review on Chrome Store
 
