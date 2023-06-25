@@ -60,3 +60,5 @@
 * Updated Input Fields
 
 * Made Biometra documentation
+
+* Submitted Biometra (test version) for review on Chrome Store
