@@ -59,6 +59,16 @@
 
 * Updated Input Fields
 
-* Made Biometra documentation
+* Made Biometra documentation ( Wiki, ReadMe & Atlassian
 
 * Submitted Biometra (test version) for review on Chrome Store
+
+* Updates on Biometra Landing Page
+
+# 25/06/23
+
+* Made Biometra Functionality Page
+
+> Hosted on Vercel
+
+* Updates on Biometra Landing Page
