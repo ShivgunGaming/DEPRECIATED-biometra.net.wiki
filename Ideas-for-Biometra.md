@@ -13,7 +13,7 @@
 
 > Improve the UI and improve Biometra in general.
 
-## Make Biometra Documentation - Finished on 24/06/2023
+## Make Biometra Documentation - Finished on 24/06/2023 with Atlassian complete, but documentation will have to be updated everyday for daily progress and ideas and new features and vision.
 
 > Finished work on Biometra documentation
 
