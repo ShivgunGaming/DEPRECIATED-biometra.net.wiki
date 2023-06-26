@@ -22,3 +22,7 @@
 > Made Biometra roadmap
 
 > Made Biometra main documentation explaining all the features
+
+## Get a proper domain name for Biometra landing page.
+
+> biometra.net
