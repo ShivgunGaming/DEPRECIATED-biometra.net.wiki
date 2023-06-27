@@ -84,3 +84,13 @@
 * Submitted testing version of Biometra for review to Chrome Store (sadly one chain)
 
 * Updated documentation
+
+* Deployed Biometra to production (same version on review for Chrome)
+
+> Deployed changes to production (yarn build) 🔨
+
+> All functionality is working good (no flaws) ⭐
+
+> No errors in the production ready build (all bugs fixed, working clean) 🧹
+
+> UI / UX design is spectacular (build with Ant Design, and React) ✨
