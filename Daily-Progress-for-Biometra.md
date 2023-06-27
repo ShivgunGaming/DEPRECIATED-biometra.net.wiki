@@ -72,3 +72,15 @@
 > Hosted on Vercel
 
 * Updates on Biometra Landing Page
+
+# 27/06/23
+
+* Fixed Tabs.TabPane bug
+
+* Made posters for Biometra with Canva
+
+* Made tweet on Biometra Twitter page about recent Medium article
+
+* Submitted testing version of Biometra for review to Chrome Store (sadly one chain)
+
+* Updated documentation
