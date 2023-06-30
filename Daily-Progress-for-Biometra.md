@@ -94,3 +94,11 @@
 > No errors in the production ready build (all bugs fixed, working clean) 🧹
 
 > UI / UX design is spectacular (build with Ant Design, and React) ✨
+
+# 29 - 30 /6/23:
+
+* Made Tweets on Biometra Twitter Page
+
+* Made new and improved landing page from Biometra
+
+> Link to new landing page = https://biometra.vercel.app/
