@@ -95,10 +95,32 @@
 
 > UI / UX design is spectacular (build with Ant Design, and React) ✨
 
-# 29 - 30 /6/23:
+# 29 - 30 /06/23:
 
-* Made Tweets on Biometra Twitter Page
+* Made Tweets on Biometra Twitter Page 🌓
 
-* Made new and improved landing page from Biometra
+> GMs, tweets and even a thread 🚀
 
-> Link to new landing page = https://biometra.vercel.app/
+* Made new and improved landing page for Biometra ☄️
+
+> Link to new landing page = https://biometra.vercel.app/ 🌠
+
+* Made a new Github repo ⭐
+
+> This repo was for the new and improved landing page, built with Typescript, Tailwind and Next, with 💖
+
+* Updated the documentation for Biometra 🛸
+
+> Gotta keep up to date with the docs, it's a must 🌎
+
+* Made a Medium article showing the pros and cons of Biometra and Metamask 🔮
+
+> 2 minute read on the Biometra Medium page that is linked in the landing page 😎
+
+* Designed a banner in Canva for the Medium article 🐇
+
+> Improving designing skills with this process 🌌
+
+* Testing Biometra dApp to see if all the functionality is working good 🦄💜
+
+> They are working splended 👾
