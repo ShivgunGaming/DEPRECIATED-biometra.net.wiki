@@ -95,7 +95,7 @@
 
 > UI / UX design is spectacular (build with Ant Design, and React) ✨
 
-# 29 - 30 /06/23:
+# 30 /06/23:
 
 * Made Tweets on Biometra Twitter Page 🌓
 
