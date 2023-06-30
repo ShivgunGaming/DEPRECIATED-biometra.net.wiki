@@ -124,3 +124,7 @@
 * Testing Biometra dApp to see if all the functionality is working good 🦄💜
 
 > They are working splended 👾
+
+* Crossed 600 contributions on Github today 🧙
+
+> Magical, very good achievement, but hard work never stops, keep building 💪
