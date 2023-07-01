@@ -128,3 +128,21 @@
 * Crossed 600 contributions on Github today 🧙
 
 > Magical, very good achievement, but hard work never stops, keep building 💪
+
+# 1/07/23
+
+* Made Tweets on Biometra Twitter Page 🌓
+
+> GMs, tweets and even a thread 🚀
+
+* Updated the documentation for Biometra 🛸
+
+> Gotta keep up to date with the docs, it's a must 🌎
+
+* Made a Medium article showing the pros and cons of Biometra and Metamask 🔮
+
+> 2 minute read on the Biometra Medium page that is linked in the landing page 😎
+
+* Designed a banner in Canva for the Medium article 🐇
+
+> Improving designing skills with this process 🌌
