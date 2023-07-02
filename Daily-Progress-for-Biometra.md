@@ -160,3 +160,7 @@
 * Updated my own Twitter profile by making my own Twitter Banner with Canva 🪞 💜
 
 > Improving designing skills with this process 🌌
+
+* Made a Medium article showing the security risks in Web3 and the epidemic of token and NFT theft 🕉
+
+> 2 minute read on the Biometra Medium page that is linked in the Landing Page and Twitter Page 💎
