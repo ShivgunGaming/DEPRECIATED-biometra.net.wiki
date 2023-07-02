@@ -139,10 +139,20 @@
 
 > Gotta keep up to date with the docs, it's a must 🌎
 
-* Made a Medium article showing the pros and cons of Biometra and Metamask 🔮
+# 2/07/23
 
-> 2 minute read on the Biometra Medium page that is linked in the landing page 😎
+* Added animation to the new and improved Biometra landing page
 
-* Designed a banner in Canva for the Medium article 🐇
+> Added moving animation, but few adjust need to be made before being deployed to production
 
-> Improving designing skills with this process 🌌
+* Made Tweets on Biometra Twitter Page
+
+> Gms
+
+* Testing out the features on Biometra main wallet to see if everything is working as should
+
+> All the features are working and there are no bugs
+
+* Updated the documentation for Biometra 🛸
+
+> Gotta keep up to date with the docs, it's a must 🌎
