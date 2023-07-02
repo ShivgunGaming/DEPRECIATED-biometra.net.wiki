@@ -141,18 +141,22 @@
 
 # 2/07/23
 
-* Added animation to the new and improved Biometra landing page
+* Added animation to the new and improved Biometra Landing Page 🔮
 
-> Added moving animation, but few adjust need to be made before being deployed to production
+> Added moving animation, but few adjust need to be made before being deployed to production 🪄
 
-* Made Tweets on Biometra Twitter Page
+* Made Tweets on Biometra Twitter Page 🕊️
 
-> Gms
+> Gms, lots of GMs, my Twitter is booming, tweet impressions up 86%, profile visits 2,700 + 🦄
 
-* Testing out the features on Biometra main wallet to see if everything is working as should
+* Testing out the features on Biometra to see if everything is working as should ✨
 
-> All the features are working and there are no bugs
+> All the features are working and there are no bugs 💫
 
-* Updated the documentation for Biometra 🛸
+* Updated the documentation for Biometra Docs ❄️
 
-> Gotta keep up to date with the docs, it's a must 🌎
+> Gotta keep up to date with the docs, it's a must 🐇
+
+* Updated my own Twitter profile by making my own Twitter Banner with Canva 🪞 💜
+
+> Improving designing skills with this process 🌌
