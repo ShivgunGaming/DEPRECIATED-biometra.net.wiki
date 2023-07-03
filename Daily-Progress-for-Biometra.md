@@ -147,7 +147,7 @@
 
 * Made Tweets on Biometra Twitter Page 🕊️
 
-> Tweet about Medium article & Gms, lots of GMs, my Twitter is booming, tweet impressions up 86%, profile visits 4,500 + 🦄
+> Tweet about Medium article & Gms, lots of GMs, my Twitter is booming, tweet impressions up 126%, profile visits 4,500 + 🦄
 
 * Testing out the features on Biometra to see if everything is working as should ✨
 
