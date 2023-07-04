@@ -164,3 +164,29 @@
 * Made a Medium article showing the security risks in Web3 and the epidemic of token and NFT theft 🕉
 
 > 2 minute read on the Biometra Medium page that is linked in the Landing Page and Twitter Page 💎
+
+# 4/07/23
+
+* Made a video describing all the services that Biometra provides as well as our mission / vision 🌌
+
+> Video took 2 hours to make and is now uploaded to Biometra Twitter page 🚀
+
+* Make a Medium article talking about the benefits of biometrics in Web3, as well as the privacy issues, now published on Biometra Medium page 🛸
+
+> Medium article is 2 minutes long and is shared on the Biometra Twitter Page 🌏
+
+* Made Tweets about Biometra on the Biometra Twitter page 🌕
+
+> Made lots of tweets about Biometra, including the Video, Biometra Introduction as well as the Medium article 🎆
+
+* Lots of GM's, reacting to people's profile and replying to lots of people ⚡
+
+> Crossed over 5,600 profile visits and 134% tweet impressions 👾
+
+* Testing out Biometra to see if all the functionality is working great 👽
+
+> Everything is working flawlessly, with no errors in sight 🌠
+
+* Updated the documentation for Biometra Docs 🪐
+
+> Gotta keep up to date with the docs, it's a must 🛰️
