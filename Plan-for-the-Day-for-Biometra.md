@@ -1,6 +1,6 @@
 # Welcome to the biometra.net wiki!
 
-Biometra Ideas, Biometra Plans for the day and Biometra Progress is recorded here!
+# Biometra Ideas, Biometra Plans for the day and Biometra Progress is recorded here!
 
 6/07/23
 
