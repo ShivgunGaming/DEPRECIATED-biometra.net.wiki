@@ -6,6 +6,8 @@
 
 > Functionality Page Update | Code | Add new features
 
+* ✅
+
 > Landing Page Update | Code | Fix padding and other inconsistencies
 
 > Gms | Write Content | Replying to people's Twitter posts
