@@ -18,4 +18,4 @@
 
 > Canva | Design Content | Design banner for the Medium article ✅
 
-> Docs | Update Content | Update Content in the documentation
+> Docs | Update Content | Update Content in the documentation ✅
