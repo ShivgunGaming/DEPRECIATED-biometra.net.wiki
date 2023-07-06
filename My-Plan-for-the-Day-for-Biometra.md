@@ -14,7 +14,7 @@
 
 > Medium | Write Content | Write articles about Biometra ✅
 
-> Video | Editing Content | Make few adjustments to the video I made, linked to the Twitter page
+> Video | Editing Content | Make few adjustments to the video I made, linked to the Twitter page ❌ - Got busy with Chrome Web Store
 
 > Canva | Design Content | Design banner for the Medium article ✅
 
