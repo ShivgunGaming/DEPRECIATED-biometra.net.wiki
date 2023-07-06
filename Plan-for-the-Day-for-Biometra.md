@@ -10,6 +10,8 @@
 
 > Landing Page Update | Code | Fix padding and other inconsistencies
 
+* ✅
+
 > Gms | Write Content | Replying to people's Twitter posts
 
 > Tweets | Write Content | Writing tweets about Biometra and biometric scanning
