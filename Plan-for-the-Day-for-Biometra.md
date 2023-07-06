@@ -16,10 +16,16 @@
 
 > Tweets | Write Content | Writing tweets about Biometra and biometric scanning
 
+* ✅
+
 > Medium | Write Content | Write articles about Biometra
+
+* ✅
 
 > Video | Editing Content | Make few adjustments to the video I made, linked to the Twitter page
 
 > Canva | Design Content | Design banner for the Medium article
+
+* ✅
 
 > Docs | Update Content | Update Content in the documentation
