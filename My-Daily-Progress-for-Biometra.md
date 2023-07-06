@@ -231,4 +231,4 @@
 
 > Keep Buidling 💪
 
-_In summary, everything is going well. Biometra is in the Chrome Store, that seemed impossible a few weeks ago, got a new and enhanced landing page with a good domain name, Biometra twitter is booming and people are starting to notice Biometra, and the Medium articles I write really explain what Biometra is and what we are aiming to accomplish, and having lots of fun buidling out my own brand, Biometra. The buidling never stops, we gotta get on da grind and keep buidling 💪_
+_In summary, everything is going awesome. Biometra is in the Chrome Store, that seemed impossible a few weeks ago, got a new and enhanced landing page with a good domain name, Biometra twitter is booming and people are starting to notice Biometra, and the Medium articles I write really explain what Biometra is and what we are aiming to accomplish, and having lots of fun buidling out my own brand, Biometra. The buidling never stops, we gotta get on da grind and keep buidling 💪_
