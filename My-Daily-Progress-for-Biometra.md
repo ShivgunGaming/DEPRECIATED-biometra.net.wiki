@@ -193,40 +193,42 @@
 
 # 6/07/23
 
-* Updated the Biometra Functionality Page and added and removed certain functions that aren't in Biometra anymore
+* Updated the Biometra Functionality Page and added and removed certain functions that aren't in Biometra anymore ✨
 
-> Updated the Functionality Page chains and other functionalities in the index.md file in Github
+> Updated the Functionality Page chains and other functionalities in the index.md file in Github 🔮
 
-* Fixed the padding in the Biometra Landing Page, made the text more centered the page and made the text bold
+* Fixed the padding in the Biometra Landing Page, made the text more centered the page and made the text bold 💫
 
-> Made the necessary changes required but haven't deployed the changes to production yet
+> Made the necessary changes required but haven't deployed the changes to production yet 🎩
 
-* Published Biometra to the Chrome Web Store, Biometra testing version, not the official version as I want to enhance it
+* Published Biometra to the Chrome Web Store, Biometra testing version, not the official version as I want to enhance it 🧙🏻‍♂️
 
-> Published Biometra, but only works on my device as I don't have a cloud server where everyone can assess it, didn't know that till today #lessonlearned 
+> Published Biometra, but only works on my device as I don't have a cloud server where everyone can assess it, didn't know that till today #lessonlearned 🦄
 
-> You learn something new everyday
+> You learn something new everyday 💖
 
-* Wrote a Medium article talking about Biometra features and future plans
+* Wrote a Medium article talking about Biometra features and future plans 🎇
 
-> Wrote a medium article in the Biometra Medium Page talking about the features currently in Biometra and future plans to enhance Biometra further and make Biometra the best and most safest Web3 wallet ever created
+> Wrote a medium article in the Biometra Medium Page talking about the features currently in Biometra and future plans to enhance Biometra further and make Biometra the best and safest Web3 wallet ever created 🧿
 
-* Designed the Medium article banner with Canva
+* Designed the Medium article banner with Canva ☄️
 
-> This experience with Canva will further enhance my designing skills
+> This experience with Canva will further enhance my designing skills ⚡️
 
-* Lots of tweets about Biometra and mentioning Biometra medium article and the fact that I have published Biometra to Chrome Store
+* Lots of tweets about Biometra and mentioning Biometra medium article and the fact that I have published Biometra to Chrome Store ⚗️
 
-> 5,700 + profile visits, 2,700 + tweet impressions, 66 mentions and 7 new followers
+> 5,700 + profile visits, 2,700 + tweet impressions, 66 mentions and 7 new followers 💎
 
-* Lots of replies on Twitter with GMs
+* Lots of replies on Twitter with GMs 💕
 
-> Have to keep on top of GMs as that in turn get's me more profile clicks and that will also put Biometra on the map
+> Have to keep on top of GMs as that in turn get's me more profile clicks and that will also put Biometra on the map ❤️‍🔥
 
 * Updated the documentation for Biometra Docs 🪐
 
 > Gotta keep up to date with the docs, it's a must 🛰️
 
-* Lots of learning about designing, publishing, writing, coding and College life
+* Lots of learning about designing, publishing, writing, coding and College life 🌷
 
 > Keep Buidling 💪
+
+_In summary, everything is going well. Biometra is in the Chrome Store, that seemed impossible a few weeks ago, got a new and enhanced landing page with a good domain name, Biometra twitter is booming and people are starting to notice Biometra, the Medium articles I write really explain what Biometra is and what we are aiming to accomplish, and having lots of fun buidling out my own brand, Biometra. The buidling never stops, we gotta get on da grind and keep buidling 💪_
