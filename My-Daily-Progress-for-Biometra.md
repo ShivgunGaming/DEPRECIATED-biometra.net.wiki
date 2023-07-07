@@ -245,7 +245,7 @@ _In summary, everything is going awesome. Biometra is in the Chrome Store, that 
 
 * Wrote lots of GMs and replying to the GMs, to spread the word about Biometra
 
-> This strategy is working great, as Biometra is going out there and people are starting to notice it
+> This strategy is working great, as Biometra is going out there and people are starting to notice it. My profile visits are 5,794, 5,119.8% up and my tweet impressions are 3,271, up 226.1%
 
 * Wrote a thread about Biometra, pros and cons
 
@@ -264,3 +264,5 @@ _In summary, everything is going awesome. Biometra is in the Chrome Store, that 
 > Gotta keep up to date with the docs, it's a must 🛰️
 
 * Lots of designing, publishing, writing, reading, coding and learning more about College life 🌷
+
+In summary, everything is going splended. Biometra is in the Chrome Store, that seemed impossible a few weeks ago, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, Biometra twitter is booming and people are starting to notice Biometra as one of my tweets just crossed 600 views, and the Medium articles I write really explain what Biometra is and what we are aiming to accomplish, and having lots of fun buidling out my own brand, Biometra. The buidling never stops, we gotta get on da grind and keep buidling 💪
