@@ -235,29 +235,29 @@ _In summary, everything is going awesome. Biometra is in the Chrome Store, that 
 
 # 7/07/23
 
-* Modified and deployed Biometra landing page to production
+* Modified and deployed Biometra landing page to production 🌌
 
-> The landing page for Biometra with the new and improved changes has been deployed to production
+> The landing page for Biometra with the new and improved changes has been deployed to production 🚀
 
-* Tested Biometra and Biometra extension version to see if everything is working great with no bugs
+* Tested Biometra and Biometra extension version to see if everything is working great with no bugs 🛸
 
-> All the functionality and features are working great with no bugs
+> All the functionality and features are working great with no bugs 🔭
 
-* Wrote lots of GMs and replying to the GMs, to spread the word about Biometra
+* Wrote lots of GMs and replying to the GMs, to spread the word about Biometra 👽
 
-> This strategy is working great, as Biometra is going out there and people are starting to notice it. My profile visits are 5,794, 5,119.8% up and my tweet impressions are 3,271, up 226.1%
+> This strategy is working great, as Biometra is going out there and people are starting to notice it. My profile visits are 5,794, 5,119.8% up and my tweet impressions are 3,271, up 226.1% 🎇
 
-* Wrote a thread about Biometra, pros and cons
+* Wrote a thread about Biometra, pros and cons 🌙
 
-> Wrote a thread about Biometra's pros and cons, so that people can weigh up there options
+> Wrote a thread about Biometra's pros and cons, so that people can weigh up there options 🌍
 
-* Wrote a Medium article talking about what Biometra has to offer in it's services
+* Wrote a Medium article talking about what Biometra has to offer in it's services ⚡
 
-> Wrote this so that people can see what the difference is between Biometra compared to a standard wallet
+> Wrote this so that people can see what the difference is between Biometra compared to a standard wallet 🌞
 
-* Designed the banners that were used in the thread and the Medium article with Canva
+* Designed the banners that were used in the thread and the Medium article with Canva 👩🏿‍🚀
 
-> This is good experience as it enhances my design skills
+> This is good experience as it enhances my design skills 🕊️
 
 * Updated the documentation for Biometra Docs 🪐
 
