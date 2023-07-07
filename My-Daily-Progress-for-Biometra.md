@@ -232,3 +232,35 @@
 > Keep Buidling 💪
 
 _In summary, everything is going awesome. Biometra is in the Chrome Store, that seemed impossible a few weeks ago, got a new and enhanced landing page with a good domain name, Biometra twitter is booming and people are starting to notice Biometra, and the Medium articles I write really explain what Biometra is and what we are aiming to accomplish, and having lots of fun buidling out my own brand, Biometra. The buidling never stops, we gotta get on da grind and keep buidling 💪_
+
+# 7/07/23
+
+* Modified and deployed Biometra landing page to production
+
+> The landing page for Biometra with the new and improved changes has been deployed to production
+
+* Tested Biometra and Biometra extension version to see if everything is working great with no bugs
+
+> All the functionality and features are working great with no bugs
+
+* Wrote lots of GMs and replying to the GMs, to spread the word about Biometra
+
+> This strategy is working great, as Biometra is going out there and people are starting to notice it
+
+* Wrote a thread about Biometra, pros and cons
+
+> Wrote a thread about Biometra's pros and cons, so that people can weigh up there options
+
+* Wrote a Medium article talking about what Biometra has to offer in it's services
+
+> Wrote this so that people can see what the difference is between Biometra compared to a standard wallet
+
+* Designed the banners that were used in the thread and the Medium article with Canva
+
+> This is good experience as it enhances my design skills
+
+* Updated the documentation for Biometra Docs 🪐
+
+> Gotta keep up to date with the docs, it's a must 🛰️
+
+* Lots of designing, publishing, writing, reading, coding and learning more about College life 🌷
