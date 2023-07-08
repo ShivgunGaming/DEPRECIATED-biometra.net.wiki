@@ -269,29 +269,33 @@ In summary, everything is going splended. Biometra is in the Chrome Store, that 
 
 # 8/07/23
 
-* Updated the Biometra Landing Page and published to production
+* Updated the Biometra Landing Page and published to production 🌌
 
-> Make the font family the same font as the rest of the page and deployed into production
+> Make the font family the same font as the rest of the page and deployed into production 🚀
 
-* Testing Biometra to see if all the functionality and features are working and tested Phantom to Biometra
+* Testing Biometra to see if all the functionality and features are working and tested Phantom to Biometra 🪐
 
-> All the functionality and features and working smoothly and Phantom wallet also works in Biometra as well, and Metamask as well
+> All the functionality and features and working smoothly and Phantom wallet also works in Biometra as well, and Metamask as well 🛸
 
-* Wrote lots of GMs and replying to lots of people to get Biometra on the map
+* Wrote lots of GMs and replying to lots of people to get Biometra on the map 💫
 
-> Lots of views and profile visits to the Biometra Twitter Page
+> Lots of views and profile visits to the Biometra Twitter Page 🛰️
 
-* Wrote a thread about how Biometra enhances web3 security
+* Wrote a thread about how Biometra enhances web3 security 🔭
 
-> Wrote the thread because this shows what the difference is between Biometra compared to other web3 wallets
+> Wrote the thread because this shows what the difference is between Biometra compared to other web3 wallets ☄️
 
-* Designed the Banner that is used in the Twitter thread with Canva
+* Wrote a Medium article talking about why you would use Biometra 🌠
 
-> This banner was designed to make the thread look more appealing and to also enhance my designing skills
+> Wrote this so that people can see why you would use Biometra as to other web3 wallets 🌀
 
-* Updated the documentation for Biometra Docs 🪐
+* Designed the Banner that is used in the Twitter thread and Medium article with Canva ✨
 
-> Gotta keep up to date with the docs, it's a must 🛰️
+> This banner was designed to make the thread look more appealing and to also enhance my designing skills 🌙
+
+* Updated the documentation for Biometra Docs 👾
+
+> Gotta keep up to date with the docs, it's a must 🌃
 
 * Lots of designing, learning, writing, reading, coding and learning more about College life 🌷
 
