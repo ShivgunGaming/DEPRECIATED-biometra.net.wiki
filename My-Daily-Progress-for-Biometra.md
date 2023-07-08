@@ -266,3 +266,33 @@ _In summary, everything is going awesome. Biometra is in the Chrome Store, that 
 * Lots of designing, learning, writing, reading, coding and learning more about College life 🌷
 
 In summary, everything is going splended. Biometra is in the Chrome Store, that seemed impossible a few weeks ago, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, Biometra twitter is booming and people are starting to notice Biometra as one of my tweets just crossed 600 views, and the Medium articles I write really explain what Biometra is and what we are aiming to accomplish, and having lots of fun buidling out my own brand, Biometra. The buidling never stops, we gotta get on da grind and keep buidling 💪
+
+# 8/07/23
+
+* Updated the Biometra Landing Page and published to production
+
+> Make the font family the same font as the rest of the page and deployed into production
+
+* Testing Biometra to see if all the functionality and features are working and tested Phantom to Biometra
+
+> All the functionality and features and working smoothly and Phantom wallet also works in Biometra as well, and Metamask as well
+
+* Wrote lots of GMs and replying to lots of people to get Biometra on the map
+
+> Lots of views and profile visits to the Biometra Twitter Page
+
+* Wrote a thread about how Biometra enhances web3 security
+
+> Wrote the thread because this shows what the difference is between Biometra compared to other web3 wallets
+
+* Designed the Banner that is used in the Twitter thread with Canva
+
+> This banner was designed to make the thread look more appealing and to also enhance my designing skills
+
+* Updated the documentation for Biometra Docs 🪐
+
+> Gotta keep up to date with the docs, it's a must 🛰️
+
+* Lots of designing, learning, writing, reading, coding and learning more about College life 🌷
+
+_In summary, everything is going awesome. Biometra is in the Chrome Store, that seemed impossible a few weeks ago, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, and the new and improved landing page is in production. Biometra twitter is booming and people are starting to notice Biometra as one of my tweets just crossed 600 views, and the Medium articles I write really explain what Biometra is and what we are aiming to accomplish and having lots of fun buidling out my own brand, Biometra. The buidling never stops, we gotta get on da grind and keep buidling 💪_
