@@ -29,6 +29,8 @@
 
 > Write a few threads
 
+> GMs of course
+
 > Marketing and advertising, talking about the vision of Biometra
 
 > Already tested Biometra, to see if everything is working as it is supposed to ✅
