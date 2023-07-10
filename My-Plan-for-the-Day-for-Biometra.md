@@ -19,3 +19,16 @@
 > Canva | Design Content | Design banner for the Medium article ✅
 
 > Docs | Update Content | Update Content in the documentation ✅
+
+
+# 10/7/23
+
+> Write a Medium article
+
+> Write a few tweets
+
+> Write a few threads
+
+> Marketing and advertising, talking about the vision of Biometra
+
+> Already tested Biometra, to see if everything is working as it is supposed to ✅
