@@ -300,3 +300,37 @@ In summary, everything is going splended. Biometra is in the Chrome Store, that 
 * Lots of designing, learning, writing, reading, coding and learning more about College life 🌷
 
 _In summary, everything is going awesome. Biometra is in the Chrome Store, that seemed impossible a few weeks ago, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, and the new and improved landing page is in production. Biometra twitter is booming and people are starting to notice Biometra as one of my tweets just crossed 600 views, and the Medium articles I write really explain what Biometra is and what we are aiming to accomplish and having lots of fun buidling out my own brand, Biometra. The buidling never stops, we gotta get on da grind and keep buidling 💪_
+
+# 10/07/23
+
+* Tested Biometra and Biometra extension version to make sure all the functionality and features are working correctly 🌌
+
+> All the functionality is working splended with no errors in both the development and production ready versions 🚀
+
+* Wrote a thread talking about the future of Web3 security with biometrics which is Biometra 🛸
+
+> This thread was written so that people can see what Biometra is all about and it is also for marketing purposes 💫
+
+* Wrote another thread talking about the future of Web3 with Biometra at the forfront of Web3 security ☄️
+
+> This thread is to talk about the vision and to see the vision turn into a reality 👽
+
+* Wrote lots of GMs and replying to lots of people 🌟
+
+> This is to get Biometra on the map and to get the exposure Tweet impressions = 3,782 271.9% Profile visits = 8,589 5,864.6% 🌙
+
+* Wrote a Medium article talking about voice authentication and how it can really push Biometra to be very secure 📡
+
+> Voice recognition coupled with other forms of authentication like face authentication, iris scanning and fingerprint scanning can push Biometra to become the most secure wallet in web3 ☄️🔥🌞
+
+* Wrote two tweets, one of them was talking about Biometra and it's release, which is coming soon 👩🏿‍🚀
+
+> This is to keep the users updated on when Biometra will be released and when it will be live for people to try out and to test 🛰️
+
+* Updated the documentation for Biometra Docs 👾
+
+> Gotta keep up to date with the docs, it's a must 🌃
+
+* Lots of designing, learning, writing, reading, coding and learning more about College life 🌷
+
+_In summary, everything is going awesome. Biometra is in the Chrome Store, that seemed impossible a few weeks ago, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, and the new and improved landing page is in production. Biometra twitter is booming and people are starting to notice Biometra as one of my tweets just crossed 600 views, and the Medium articles I write really explain what Biometra is and what we are aiming to accomplish and having lots of fun buidling out my own brand, Biometra. The buidling never stops, we gotta get on da grind and keep buidling 💪_
