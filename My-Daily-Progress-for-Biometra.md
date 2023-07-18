@@ -334,3 +334,41 @@ _In summary, everything is going awesome. Biometra is in the Chrome Store, that 
 * Lots of designing, learning, writing, reading, coding and learning more about College life 🌷
 
 _In summary, everything is going awesome. Biometra is in the Chrome Store, that seemed impossible a few weeks ago, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, and the new and improved landing page is in production. Biometra twitter is booming and people are starting to notice Biometra as one of my tweets just crossed 600 views, and the Medium articles I write really explain what Biometra is and what we are aiming to accomplish and having lots of fun buidling out my own brand, Biometra. The buidling never stops, we gotta get on da grind and keep buidling 💪_
+
+# 18/07/23
+
+* Tested Biometra to see if all the functionality and features are working as expected 🔮
+
+> All the functionality and features are working splendidly 🧙‍♂️
+
+* Tried Render to see if I can get a server for the production ready version for Biometra 🚀
+
+> I was able to be the server up and running after a few tries, but I got the server up and running on Render with the server url 🌌
+
+* Made a new repository containing the official version of Biometra that is used in the production ready version 👩‍🚀
+
+> I made this so that I can always access it and I also made it so that I can get the server 🛸
+
+* Made a thread talking about the statistics about hacks happening in Web3 👾
+
+> This thread is a very descriptive thread talking about the different types of hacks happening in the web3 space and how you can protect yourself from these hacks and how Biometra can help you stay safe 🖋️
+
+* Replied to lots of people with GMs ☄️
+
+> My Biometra twitter account is blowing up: Tweet impressions 4,412 316.2% UP Profile visits 9,964 2,755.0% UP Mentions 112 11,100.0% UP, the tweets and the threads are boosting the stats 🌃
+
+* Made a Medium article talking about how fingerprint authentication is going to revolutionize the web3 space with its advanced security and stability, and Biometra includes this technology, as well as voice recognition, and iris authentication 🐇
+
+> This Medium article is a 3 minute article and is a very good read and it is talking about fingerprint authentication in web3 wallets, specifically Biometra and it is to see what a difference biometric authentication can make in this web3 space - will make a tweet about this article ⛲
+
+* Designed the banner that were used in the thread and the Medium article with Canva 🌖
+
+> I designed them myself as it will improve my designing skills and enhance my skillset to new heights 🍡
+
+* Updated the Biometra documentation ☕
+
+> Gotta keep on top of the docs, it is a must ☯
+
+* Lots of designing, learning, writing, reading, coding and College life 🌷
+
+_In summary, everything is going awesome. Biometra is in the Chrome Store, that seemed impossible a few weeks ago, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, and the new and improved landing page is in production. Biometra twitter is booming and people are starting to notice Biometra as one of my tweets just crossed 600 views, and the Medium articles I write really explain what Biometra is and what we are aiming to accomplish and having lots of fun buidling out my own brand, Biometra. The buidling never stops, so defy all odds and conquer the world. We gotta get on da grind and keep buidling 💪_
