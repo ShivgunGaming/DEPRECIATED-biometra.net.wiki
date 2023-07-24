@@ -375,45 +375,45 @@ _In summary, everything is going awesome. Biometra is in the Chrome Store, that 
 
 # 24/07/23
 
-* Fixed the Biometra backend to make Biometra accessible from any device
+* Fixed the Biometra backend to make Biometra accessible from any device 🪐 ✨
 
-> Fixed the Biometra backend with render, this makes it so that everyone can access the wallet, and render server is always listening for API calls
+> Fixed the Biometra backend with render, this makes it so that everyone can access the wallet, and render server is always listening for API calls 🔮
 
-* Tested Biometra to see if all the functionality and features are working good
+* Tested Biometra to see if all the functionality and features are working good 🚀
 
-> The functionality and features are working splendidly, with no errors and all the data is being displayed in the network console and Biometra
+> The functionality and features are working splendidly, with no errors and all the data is being displayed in the network console and Biometra ⋆｡ﾟ☁︎｡⋆｡ ﾟ☾ ﾟ｡⋆
 
-* Found out about the file structure needed to deploy Biometra to the Chrome Store
+* Found out about the file structure needed to deploy Biometra to the Chrome Store ☄ 🪐 🌖 🌠 ☄
 
-> This is to make sure that the published product doesn't come back with errors, as we need the build file to be displayed first
+> This is to make sure that the published product doesn't come back with errors, as we need the build file to be displayed first 👨‍🚀
 
-* Updated the Readme for the biometra main repo and the biometra backend repo
+* Updated the Readme for the biometra main repo and the biometra backend repo 🌍
 
-> I did this so that the repo is descriptive and how to install and run the repo, which being the main version of Biometra, as well as the server / backend of Biometra
+> I did this so that the repo is descriptive and how to install and run the repo, which being the main version of Biometra, as well as the server / backend of Biometra 🎮 🕹️ 👾
 
-* Wrote a tweet talking about the future of web3 security
+* Wrote a tweet talking about the future of web3 security 🌿
 
-> This tweet is talking about how biometric authentication will change the game
+> This tweet is talking about how biometric authentication will change the game ☄️ 🔥 🌞
 
-* Wrote a thread talking about the different authentication methods that will replace 12 word seed phrase
+* Wrote a thread talking about the different authentication methods that will replace 12 word seed phrase 🥏
 
-> I wrote this because it is a matter of time before the seed phrases are gone and new and improved authentication methods will replace 12 word seed phrases and innovation will always improve
+> I wrote this because it is a matter of time before the seed phrases are gone and new and improved authentication methods will replace 12 word seed phrases and innovation will always improve 🐙
 
-* I wrote a Medium article talking about the vulnerabilities of 12 word seed phrases and how you can safe guard your wallet
+* I wrote a Medium article talking about the vulnerabilities of 12 word seed phrases and how you can safe guard your wallet 🥵 🔥 ☄️ 💗 👩‍🚒
 
-> I wrote this because this shows the dangers of 12 word seed phrases and how it is so easy for hackers to hack into your wallet and take your crypto and nfts, and this shows that we need better authentication methods to safeguard our web3 assets
+> I wrote this because this shows the dangers of 12 word seed phrases and how it is so easy for hackers to hack into your wallet and take your crypto and nfts, and this shows that we need better authentication methods to safeguard our web3 assets 🌝 🌸 🌟
 
-* Replied to lots of people with GMs ☄️
+* Replied to lots of people with GMs 🏝️
 
-> My Biometra twitter account is blowing up: Tweet impressions 4,412 316.2% UP Profile visits 9,964 2,755.0% UP Mentions 112 11,100.0% UP, the tweets and the threads are boosting the stats 🌃
+> My Biometra twitter account is blowing up: Tweet impressions 4,412 316.2% UP Profile visits 9,964 2,755.0% UP Mentions 112 11,100.0% UP, the tweets and the threads are boosting the stats 🌼
 
-* Designed the banner that was used in the thread with Canva 🌖
+* Designed the banner that was used in the thread with Canva 🦈
 
 > I designed them myself as it will improve my designing skills and enhance my skillset to new heights 🍡
 
-* Updated the Biometra documentation 
+* Updated the Biometra documentation 🦓
 
-> Gotta keep on top of the docs, it is a must 
+> Gotta keep on top of the docs, it is a must 🎐 🦋 🧿 💠 🌀
 
 * Lots of designing, learning, writing, reading, coding and College life 🌷
 
