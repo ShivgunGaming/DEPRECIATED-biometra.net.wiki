@@ -373,7 +373,7 @@ _In summary, everything is going awesome. Biometra is in the Chrome Store, that 
 
 _In summary, everything is going awesome. Biometra is in the Chrome Store, that seemed impossible a few weeks ago, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, and the new and improved landing page is in production. Biometra twitter is booming and people are starting to notice Biometra as one of my tweets just crossed 600 views, and the Medium articles I write really explain what Biometra is and what we are aiming to accomplish and having lots of fun buidling out my own brand, Biometra. The buidling never stops, so defy all odds and conquer the world. We gotta get on da grind and keep buidling 💪_
 
-# 24/07/23
+# 24/07/23 - 4am - SHL
 
 * Fixed the Biometra backend to make Biometra accessible from any device 🪐 ✨
 
