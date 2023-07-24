@@ -372,3 +372,21 @@ _In summary, everything is going awesome. Biometra is in the Chrome Store, that 
 * Lots of designing, learning, writing, reading, coding and College life 🌷
 
 _In summary, everything is going awesome. Biometra is in the Chrome Store, that seemed impossible a few weeks ago, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, and the new and improved landing page is in production. Biometra twitter is booming and people are starting to notice Biometra as one of my tweets just crossed 600 views, and the Medium articles I write really explain what Biometra is and what we are aiming to accomplish and having lots of fun buidling out my own brand, Biometra. The buidling never stops, so defy all odds and conquer the world. We gotta get on da grind and keep buidling 💪_
+
+# 24/07/23
+
+* Fixed the Biometra backend to make Biometra accessible from any device
+
+> Fixed the Biometra backend with render, this makes it so that everyone can access the wallet, and render server is always listening for API calls
+
+* Tested Biometra to see if all the functionality and features are working good
+
+> The functionality and features are working splendidly, with no errors and all the data is being displayed in the network console and Biometra
+
+* Found out about the file structure needed to deploy Biometra to the Chrome Store
+
+> This is to make sure that the published product doesn't come back with errors, as we need the build file to be displayed first
+
+* Updated the Readme for the biometra main repo and the biometra backend repo
+
+> I did this so that the repo is descriptive and how to install and run the repo, which being the main version of Biometra, as well as the server / backend of Biometra
