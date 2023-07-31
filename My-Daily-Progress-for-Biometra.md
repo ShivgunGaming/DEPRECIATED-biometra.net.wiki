@@ -445,6 +445,10 @@ _In summary, everything is going awesome. Biometra is in the Chrome Store, that 
 
 > I wrote this so that people know that there will be other forms or wallets and authentication that will replace seed phrases, and I have to get back to uploading more content as the Biometra Twitter page has fallen off a cliff, and I am responsible for this ☕
 
+* Replied to lots of people with GMs 🏝️
+
+> I have to get back to uploading more content as the Biometra Twitter page because it has fallen off a cliff, and I am responsible for this 🌼
+
 * Wrote a Medium article talking about multi factor authentication on the Biometra Medium page 🔮
 
 > I wrote this article just to show the different forms of authentication that user are going to use in the future and how multiple forms of authentication will make Web3 much more safer, and I have to get back to uploading more content as the Biometra Twitter page and Medium page, because it has fallen off a cliff, and I am responsible for this 🌠
