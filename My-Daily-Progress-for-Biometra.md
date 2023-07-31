@@ -418,3 +418,45 @@ _In summary, everything is going awesome. Biometra is in the Chrome Store, that 
 * Lots of designing, learning, writing, reading, coding and College life 🌷
 
 _In summary, everything is going awesome. Biometra is in the Chrome Store, that seemed impossible a few weeks ago, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, and the new and improved landing page is in production and we have set up a proper server. Biometra twitter is booming and people are starting to notice Biometra as one of my tweets just crossed 600 views, and the Medium articles I write really explain what Biometra is and what we are aiming to accomplish and having lots of fun buidling out my own brand, Biometra. The buidling never stops, so defy all odds and conquer the world. We gotta get on da grind and keep buidling 💪_
+
+# 31/07/23
+
+* Tested out Biometra to see if all the functionality and features are working great 🧙‍♂️
+
+> The features and functionality are working splendidly with no errors 🚀
+
+* Tested out the backend to see if the backend is working as it is supposed to 🌌
+
+> The backend is working great, as it is fetching all the tokens and nfts and the transfer functionality is working as expected as well 👩‍🚀
+
+* Reuploaded Biometra back to the Chrome Store with the added functionality and features, including the updated backend 🛸
+
+> I uploaded Biometra to the Chrome Store again because the backend wasn't working as expected, and there were sooo much content that was made after the first time I uploaded Biometra to the Chrome Store, so added all the new content as well 👾
+
+* Uploaded Biometra Introduction video to Youtube ⛲
+
+> I did this so that I can make the store look better with the video, as the video explains our vision and all the features and functionality in Biometra ☄️
+
+* Wrote a tweet in the Biometra Twitter (X) page 🐇
+
+> I wrote a tweet telling people that our new Medium article is published, and I have to get back to uploading more content as the Biometra Twitter page has fallen off a cliff, and I am responsible for this 🌃
+
+* Wrote a thread talking about hardware wallets and how hardware wallets will be revolutionary 🌖
+
+> I wrote this so that people know that there will be other forms or wallets and authentication that will replace seed phrases, and I have to get back to uploading more content as the Biometra Twitter page has fallen off a cliff, and I am responsible for this ☕
+
+* Wrote a Medium article talking about multi factor authentication on the Biometra Medium page 🔮
+
+> I wrote this article just to show the different forms of authentication that user are going to use in the future and how multiple forms of authentication will make Web3 much more safer, and I have to get back to uploading more content as the Biometra Twitter page and Medium page, because it has fallen off a cliff, and I am responsible for this 🌠
+
+* Designed the banners that were used in the Medium article and the new and updated store with Canva 🌜
+
+> I did this so that I can make the content of Biometra look nicer and to also improve my designing skills 🌄
+
+* Updated the documentation of Biometra 🪐
+
+> Gotta keep on top of the docs, its a must 🍡
+
+* Lots of Designing, Learning, Writing, Reading and Coding 🌷
+
+_In summary, everything is going ok, could be better, but because of college, everything is at a screeching halt. I need to turn this ship around, and this will happen by starting to upload content to Biometra again. Biometra has been reuploaded to the Chrome Store, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, and the new and improved landing page is in production and we have set up a proper backend server that is now working and is uploaded with the new version of Biometra. Biometra twitter page has fallen of a cliff as I haven't been uploading content because of College, but I need to find a job so that I can drop school. The Medium articles I write really explain what Biometra is and what we are aiming to accomplish and having lots of fun buidling out my own brand, Biometra. The buidling never stops even if it feels that the world is crumbling on top of you, so defy all odds and conquer the world. We gotta get on da grind and keep buidling 💪_
