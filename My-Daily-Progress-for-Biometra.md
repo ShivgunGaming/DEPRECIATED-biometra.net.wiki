@@ -464,3 +464,23 @@ _In summary, everything is going awesome. Biometra is in the Chrome Store, that 
 * Lots of Designing, Learning, Writing, Reading and Coding 🌷
 
 _In summary, everything is going ok, could be better, but because of college, everything is at a screeching halt. I need to turn this ship around, and this will happen by starting to upload content to Biometra again. Biometra has been reuploaded to the Chrome Store, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, and the new and improved landing page is in production and we have set up a proper backend server that is now working and is uploaded with the new version of Biometra. Biometra twitter page has fallen of a cliff as I haven't been uploading content because of College, but I need to find a job so that I can drop school, goal is to apply to 10 companies by the end of the week. The Medium articles I write really explain what Biometra is and what we are aiming to accomplish and having lots of fun buidling out my own brand, Biometra. The buidling never stops even if it feels that the world is crumbling on top of you, so defy all odds and conquer the world. We gotta get on da grind and keep buidling 💪_
+
+# 3/08/23
+
+* Updated the manifest.json file
+
+> Updated the manifest.json file in the biometra extension version, changed the version and also edited the description
+
+* Made a new store and also added the new designs in the store
+
+> I made the next store look better and added the new designs to the store
+
+* I made a new description to the store
+
+> Listed all the features and functionality that is in Biometra to the description
+
+* Updated the documentation of Biometra 🪐
+
+> Gotta keep on top of the docs, its a must 🍡
+
+_In summary, everything is going ok, could be better, but because of college, everything is at a screeching halt. I need to turn this ship around, and this will happen by starting to upload content to Biometra again. Biometra has been reuploaded to the Chrome Store, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, and the new and improved landing page is in production and we have set up a proper backend server that is now working and is uploaded with the new version of Biometra. Biometra twitter page has fallen of a cliff as I haven't been uploading content because of College, but I need to find a job so that I can drop school, goal is to apply to 10 companies by the end of the week, but the goal is to become full time Web3 pirate again. The Medium articles I write really explain what Biometra is and what we are aiming to accomplish and having lots of fun buidling out my own brand, Biometra. The buidling never stops even if it feels that the world is crumbling on top of you, so defy all odds and conquer the world. We gotta get on da grind and keep buidling 💪_
