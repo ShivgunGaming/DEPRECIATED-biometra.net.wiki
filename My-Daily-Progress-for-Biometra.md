@@ -484,3 +484,29 @@ _In summary, everything is going ok, could be better, but because of college, ev
 > Gotta keep on top of the docs, its a must 🍡
 
 _In summary, everything is going ok, could be better, but because of college, everything is at a screeching halt. I need to turn this ship around, and this will happen by starting to upload content to Biometra again. Biometra has been reuploaded to the Chrome Store, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, and the new and improved landing page is in production and we have set up a proper backend server that is now working and is uploaded with the new version of Biometra. Biometra twitter page has fallen of a cliff as I haven't been uploading content because of College, but I need to find a job so that I can drop school, goal is to apply to 10 companies by the end of the week, but the goal is to become full time Web3 pirate again. The Medium articles I write really explain what Biometra is and what we are aiming to accomplish and having lots of fun buidling out my own brand, Biometra. The buidling never stops even if it feels that the world is crumbling on top of you, so defy all odds and conquer the world. We gotta get on da grind and keep buidling 💪_
+
+# 7/08/23
+
+* Edited Biometra UI to make the UX / UI design better
+
+> Changed the input fields on Biometra and some of the text to make it look better, but I want to improve the UI with Web3UIKit
+
+* Read lots of documentation about biometric authentication
+
+> Looked at different authentication methods such as face and fingerprint, and looking at how it all works
+
+* Researched a lot about different frameworks that I can use for the biometric authentication
+
+> I looked at WebAuthn and Auth0, but ended up going with Passage as the best for biometric authentication
+
+* I diagramed the authentication workflow, as I want to be as clean as possible
+
+> This diagram shows the entire authentication workflow, I want the workflow to be as clean and simple as possible, both for me and the user
+
+* Updated the documentation of Biometra 🪐
+
+> Gotta keep on top of the docs, its a must 🍡
+
+* Lots of Learning, Writing, Reading, Diagraming, Coding and Thinking 🌷
+
+_In summary, everything is going ok, could be better, but because of college, everything is at a screeching halt. I need to turn this ship around, and this will happen by starting to upload content to Biometra again. Biometra has been reuploaded to the Chrome Store, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, and the new and improved landing page is in production and we have set up a proper backend server that is now working and is uploaded with the new version of Biometra. Biometra twitter page has fallen of a cliff as I haven't been uploading content because of College, but I need to find a job so that I can drop school, goal is to apply to 10 companies by the end of the week, but the goal is to become full time Web3 pirate again. The Medium articles I write really explain what Biometra is and what we are aiming to accomplish and having lots of fun buidling out my own brand, Biometra. The buidling never stops even if it feels that the world is crumbling on top of you, so defy all odds and conquer the world. We gotta get on da grind and keep buidling 💪_
