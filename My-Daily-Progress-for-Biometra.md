@@ -513,36 +513,42 @@ _In summary, everything is going ok, could be better, but because of college, ev
 
 # 9/08/23
 
-* Enhanced the UI with Chakra UI
+* Enhanced the UI with Chakra UI 🧙‍♂️
 
-> The UI before didn't look too great, but now it looks pretty good
+> The UI before didn't look too great, but now it looks pretty good 🚀
 
-* Changed up the Biometra logo UI
+* Changed up the Biometra logo UI 🌌
 
-> I made the Biometra logo UI look better and also added an animation
+> I made the Biometra logo UI look better and also added an animation 👩‍🚀
 
-* Added a box where all the components are wrapped in
+* Added a box where all the components are wrapped in 🛸
 
-> I did this so that there is some shadow and also makes Biometra look better
+> I did this so that there is some shadow and also makes Biometra look better 👾
 
-* Changed the text that is displayed in Biometra and made it bold
+* Changed the text that is displayed in Biometra and made it bold ⛲
 
-> I did this so that it would look better
+> I did this so that it would look better ☄️
 
-* I learned Chakra UI
+* I learned Chakra UI 🐇
 
-> Now, Chakra UI is a part of my huge and diverse tech stack
+> Now, Chakra UI is a part of my huge and diverse tech stack ☕
 
-* Refactored the Home and CreateAccount code
+* Refactored the Home and CreateAccount code 🔮
 
-> Refactored with the new and improved styles
+> Refactored with the new and improved styles 🎃
 
 * Replied to lots of people with GMs 🏝️
 
 > I have to get back to uploading more content as the Biometra Twitter page because it has fallen off a cliff, and I am responsible for this 🌼
 
-* Made a tweet on Biometra X page announcing the release of Biometra v1
+* Made a tweet on Biometra X page announcing the release of Biometra v1 🎡
 
-> Did this so that people can try and test out Biometra v1
+> Did this so that people can try and test out Biometra v1 😎
+
+* Updated the documentation of Biometra 🪐
+
+> Gotta keep on top of the docs, its a must 🍡
+
+* Lots of Learning, Writing, Reading, Coding and Thinking 🌷
 
 _In summary, everything is going good, could be better, but because of college, everything is at a screeching halt. I need to turn this ship around, and this will happen by starting to upload content to Biometra again. Biometra has been reuploaded to the Chrome Store and now v1 is out, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, and the new and improved landing page is in production and we have set up a proper backend server that is now working and is uploaded with the new version of Biometra, and Biometra has now got a sleek UI. Biometra twitter page has fallen of a cliff as I haven't been uploading content because of College, but I need to find a job so that I can drop school, goal is to apply to 10 companies by the end of the week, but the goal is to become full time Web3 pirate again. The Medium articles I write really explain what Biometra is and what we are aiming to accomplish and having lots of fun buidling out my own brand, Biometra. The buidling never stops even if it feels that the world is crumbling on top of you, so defy all odds and conquer the world. We gotta get on da grind and keep buidling 💪_
