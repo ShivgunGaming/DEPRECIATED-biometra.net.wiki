@@ -552,3 +552,53 @@ _In summary, everything is going ok, could be better, but because of college, ev
 * Lots of Learning, Writing, Reading, Coding and Thinking 🌷
 
 _In summary, everything is going good, could be better, but because of college, everything is at a screeching halt. I need to turn this ship around, and this will happen by starting to upload content to Biometra again. Biometra has been reuploaded to the Chrome Store and now v1 is out, got a new and enhanced landing page with more awesome looking animations and a good domain name, but I want to get a xyz domain, and the new and improved landing page is in production and we have set up a proper backend server that is now working and is uploaded with the new version of Biometra, and Biometra has now got a sleek UI. Biometra twitter page has fallen of a cliff as I haven't been uploading content because of College, but I need to find a job so that I can drop school, goal is to apply to 10 companies by the end of the week, but the goal is to become full time Web3 pirate again. The Medium articles I write really explain what Biometra is and what we are aiming to accomplish and having lots of fun buidling out my own brand, Biometra. The buidling never stops even if it feels that the world is crumbling on top of you, so defy all odds and conquer the world. We gotta get on da grind and keep buidling 💪_
+
+# 19/08/23
+
+* Added more functionality to Biometra 🧙‍♂️
+
+> Have to keep it updated, but also have to start reading the documentation for biometrics as I have to start implement the functionality soon 🚀
+
+* Added multiple chains to Biometra, added Avalanche C Chain and Binance smart chain 🌌
+
+> I now have made Biometra cross chain, as before it was one chains before but now we have made Biometra cross chain 🛸
+
+* Fixed Tabs ant design components color 👾
+
+> I have this pink theme going on and I want to keep that going on, so i made the tabs ant design pink ☄️
+
+* Fixed the errors that where coming up in the console 🐇
+
+> Really they weren't errors, but still got rid of them 🔮
+
+* Tested Biometra to see if all the functionality is working great 🌠
+
+> Everything is working great, even the new chains 🪐
+
+* Enhanced the processing transaction sections of the transfer functionality 🎃
+
+> I did this because before it didn't look the part 🌃
+
+* Added content to Biometra ⛲
+
+> I did this to make Biometra stay fresh and up to date 🐐
+
+* I wrote a thread talking about account abstraction in web3 wallets 🎢
+
+> I did this to show the new and enhanced security that will be in web3 wallets in the near future 😎
+
+* I wrote a Medium article talking about Account abstraction and biometric in web3 walllets ☕
+
+> I again wrote this Medium article to show the new and improving web3 security ⚗️
+
+* Designed the banners that were used in the Medium article and the thread with Canva 🌜
+
+> I did this so that I can make the content of Biometra look nicer and to also improve my designing skills 🌄
+
+* Updated the documentation of Biometra 🪐
+
+> Gotta keep on top of the docs, its a must 🍡
+
+* Lots of Learning, Writing, Reading, Diagraming, Coding and Thinking 🔥
+
+_In summary, everything is going awesome! I am working on my startup, Biometra. I am applying for jobs to become full time Web3, I must. I am heavly doubling down in the crypto and Web3 space, enjoying the work and the journey. Keep hustling, keep grinding and keep buidling 💪 and enjoy the journey 🌷_
