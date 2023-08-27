@@ -602,3 +602,51 @@ _In summary, everything is going good, could be better, but because of college, 
 * Lots of Learning, Writing, Reading, Diagraming, Coding and Thinking 🔥
 
 _In summary, everything is going awesome! I am working on my startup, Biometra. I am applying for jobs to become full time Web3, I must. I am heavly doubling down in the crypto and Web3 space, enjoying the work and the journey. Keep hustling, keep grinding and keep buidling 💪 and enjoy the journey 🌷_
+
+# 27/08/23
+
+* Tested Biometra to see if all the functionality and features are working correctly 🧙‍♂️
+
+> Everything is working with no issues thus far 🚀
+
+* Removed animation from Biometra home page 🌌
+
+> The animation was too much for me, than built the changes to prod 🛸
+
+* Edited a video for the Biometra big release 👾
+
+> Video turned out awesome ⛲
+
+* Made a Medium article talking about future web3 security methods ☄️
+
+> I did this because it really weighs up the options that people have 🐇
+
+* Made 2 tweets talking about the Big Release of Biometra ☕
+
+> I made two tweets and had lots of fun making the tweets, and also got a lot of views 👩‍🚀
+
+* I reply to lots of GMs and got lots of responses back 🔮
+
+> Great marketing strat 🌃
+
+* Talked about the new features such as the cross chain compatibility and the new and enhanced UX UI design for Biometra 🍡
+
+> This is going to take Biometra from good to great 🌠
+
+* Made some designs for my Twitter banner with Canva 🪐
+
+> Had fun making the designs and really enjoyed the end result 🎃
+
+* Updated the Biometra docs ⚗️
+
+> Gotta keep updating the docs, it's a must 🖋️
+
+* Wrote a smart contract Staking smart contract for my new startup, Stakify 🧚
+
+> Gotta keep myself busy 🎡
+
+* Made a new Github repo for Stakify 🤖
+
+> Made a new Github repo with docs and the codebase, but it's just a boilerplate ⭐
+
+_In summary, everything is going awesome! I am working on my 2 startups, Biometra & Stakify. I am applying for jobs to become full time Web3, I must. I am heavly doubling down in the crypto and Web3 space, enjoying the work and the journey. Keep hustling, keep grinding and keep buidling 💪 and enjoy the journey 🌷_
