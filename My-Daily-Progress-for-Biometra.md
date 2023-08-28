@@ -650,3 +650,51 @@ _In summary, everything is going awesome! I am working on my startup, Biometra. 
 > Made a new Github repo with docs and the codebase, but it's just a boilerplate ⭐
 
 _In summary, everything is going awesome! I am working on my 2 startups, Biometra & Stakify. I am applying for jobs to become full time Web3, I must. I am heavly doubling down in the crypto and Web3 space, enjoying the work and the journey. Keep hustling, keep grinding and keep buidling 💪 and enjoy the journey 🌷_
+
+# 28/08/23
+
+* Set up the backend for Stakify with Express and ofc Moralis
+
+> Had fun setting up the backend, took about an hour
+
+* Made a boilerplate frontend for Stakify
+
+> The frontend is built with React and actually Web3UIKit, i haven't use Web3UIKit in a dogs age, so excited to use it again
+
+* Web3 Authentication with Metamask wallet for Stakify
+
+> Added authentication for Stakify in the header
+
+* Made Stakify twitter profile 
+
+> Now, i can start making posts on Stakify twitter page
+
+* Made a tweet on Stakify twitter page
+
+> Just an introduction tweet
+
+* Designed twitter banner with Canva
+
+> ofc improving my design skills
+
+* Made a video for Biometra big release
+
+> Had fun making the video, and it turned out pretty good
+
+* Made a tweet about Biometra big release
+
+> Got as of now, 95 views
+
+* Made a medium article talking about AI security
+
+> Again, did this so I can weigh in on the options on different security methods
+
+* Wrote lots of GMs
+
+> Great marketing method ofc
+
+* Updated the Biometra docs
+
+> Gotta keep on top of the docs
+
+_In summary, everything is going awesome! I am working on my 2 startups, Biometra & Stakify. I am applying for jobs to become full time Web3, I must. I am heavly doubling down in the crypto and Web3 space, enjoying the work and the journey. Keep hustling, keep grinding and keep buidling 💪 and enjoy the journey 🌷_
