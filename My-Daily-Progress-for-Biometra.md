@@ -653,60 +653,60 @@ _In summary, everything is going awesome! I am working on my 2 startups, Biometr
 
 # 28/08/23
 
-* Set up the backend for Stakify with Express and ofc Moralis
+* Set up the backend for Stakify with Express and ofc Moralis 🧙‍♂️
 
-> Had fun setting up the backend, took about an hour
+> Had fun setting up the backend, took about an hour 🚀
 
-* Made a boilerplate frontend for Stakify
+* Made a boilerplate frontend for Stakify 🌌
 
-> The frontend is built with React and actually Web3UIKit, i haven't use Web3UIKit in a dogs age, so excited to use it again
+> The frontend is built with React and actually Web3UIKit, i haven't use Web3UIKit in a dogs age, so excited to use it again 🛸
 
-* Web3 Authentication with Metamask wallet for Stakify
+* Web3 Authentication with Metamask wallet for Stakify 👾
 
-> Added authentication for Stakify in the header
+> Added authentication for Stakify in the header ☄️
 
-* Made Stakify twitter profile 
+* Made Stakify twitter profile 🐇
 
-> Now, i can start making posts on Stakify twitter page
+> Now, i can start making posts on Stakify twitter page ☕
 
-* Made a tweet on Stakify twitter page
+* Made a tweet on Stakify twitter page 👩‍🚀
 
-> Just an introduction tweet
+> Just an introduction tweet 🔮
 
-* Designed twitter banner with Canva
+* Designed twitter banner with Canva 🌃
 
-> ofc improving my design skills
+> ofc improving my design skills 🍡
 
-* Tested Biometra to see if all the functionality and features are working correctly 🧙‍♂️
+* Tested Biometra to see if all the functionality and features are working correctly 🌠
 
-> Everything is working with no issues thus far 🚀
+> Everything is working with no issues thus far 🪐
 
-* Made a video for Biometra big release
+* Made a video for Biometra big release 🌖
 
-> Had fun making the video, and it turned out pretty good
+> Had fun making the video, and it turned out pretty good 🎃
 
-* Made a tweet about Biometra big release
+* Made a tweet about Biometra big release 😎
 
-> Got as of now, 95 views
+> Got as of now, 95 views 🌄
 
-* Talked about the new features such as the cross chain compatibility and the new and enhanced UX UI design for Biometra 🍡
+* Talked about the new features such as the cross chain compatibility and the new and enhanced UX UI design for Biometra 🪄
 
-> This is going to take Biometra from good to great 🌠
+> This is going to take Biometra from good to great 🖋️
 
-* Made a medium article talking about AI security
+* Made a medium article talking about AI security 🌜
 
-> Again, did this so I can weigh in on the options on different security methods
+> Again, did this so I can weigh in on the options on different security methods ⚗️
 
-* Wrote a thread talking about XAI
+* Wrote a thread talking about XAI 🎢
 
-> XAI is the future of AI
+> XAI is the future of AI 🔥
 
-* Wrote lots of GMs
+* Wrote lots of GMs 🎡
 
-> Great marketing method ofc
+> Great marketing method ofc 🐐
 
-* Updated the Biometra docs
+* Updated the Biometra docs 🧝🏽
 
-> Gotta keep on top of the docs
+> Gotta keep on top of the docs 🧙
 
 _In summary, everything is going awesome! I am working on my 2 startups, Biometra & Stakify. I am applying for jobs to become full time Web3, I must. I am heavly doubling down in the crypto and Web3 space, enjoying the work and the journey. Keep hustling, keep grinding and keep buidling 💪 and enjoy the journey 🌷_
