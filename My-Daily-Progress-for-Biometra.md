@@ -685,6 +685,10 @@ _In summary, everything is going awesome! I am working on my 2 startups, Biometr
 
 > Got as of now, 95 views
 
+* Talked about the new features such as the cross chain compatibility and the new and enhanced UX UI design for Biometra 🍡
+
+> This is going to take Biometra from good to great 🌠
+
 * Made a medium article talking about AI security
 
 > Again, did this so I can weigh in on the options on different security methods
