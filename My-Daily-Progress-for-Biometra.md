@@ -665,6 +665,10 @@ _In summary, everything is going awesome! I am working on my 2 startups, Biometr
 
 > Added authentication for Stakify in the header ☄️
 
+* Got the smart contract ABI and address 🎑
+
+> This is key to make the smart contract interact with the frontend and backend 🎴
+
 * Made Stakify twitter profile 🐇
 
 > Now, i can start making posts on Stakify twitter page ☕
