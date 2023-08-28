@@ -677,6 +677,10 @@ _In summary, everything is going awesome! I am working on my 2 startups, Biometr
 
 > ofc improving my design skills
 
+* Tested Biometra to see if all the functionality and features are working correctly 🧙‍♂️
+
+> Everything is working with no issues thus far 🚀
+
 * Made a video for Biometra big release
 
 > Had fun making the video, and it turned out pretty good
