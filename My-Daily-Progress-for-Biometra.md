@@ -713,4 +713,4 @@ _In summary, everything is going awesome! I am working on my 2 startups, Biometr
 
 > Gotta keep on top of the docs 🧙
 
-_In summary, everything is going awesome! I am working on my 2 startups, Biometra & Stakify. I am applying for jobs to become full time Web3, I must. I am heavly doubling down in the crypto and Web3 space, enjoying the work and the journey. Keep hustling, keep grinding and keep buidling 💪 and enjoy the journey 🌷_
+_In summary, everything is going awesome! I am working on my 2 startups, Biometra & Stakify. I am applying for jobs to become full time Web3, I must. I am heavily doubling down in the crypto and Web3 space, enjoying the work and the journey. Keep hustling, keep grinding and keep buidling 💪 and enjoy the journey 🌷_
