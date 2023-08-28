@@ -697,6 +697,10 @@ _In summary, everything is going awesome! I am working on my 2 startups, Biometr
 
 > Again, did this so I can weigh in on the options on different security methods
 
+* Wrote a thread talking about XAI
+
+> XAI is the future of AI
+
 * Wrote lots of GMs
 
 > Great marketing method ofc
