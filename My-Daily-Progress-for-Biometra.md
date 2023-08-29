@@ -714,3 +714,59 @@ _In summary, everything is going awesome! I am working on my 2 startups, Biometr
 > Gotta keep on top of the docs 🧙
 
 _In summary, everything is going awesome! I am working on my 2 startups, Biometra & Stakify. I am applying for jobs to become full time Web3, I must. I am heavily doubling down in the crypto and Web3 space, enjoying the work and the journey. Keep hustling, keep grinding and keep buidling 💪 and enjoy the journey 🌷_
+
+# 29/08/23
+
+* Added all the functionality needed for Stakify
+
+> All the JS has been added today
+
+* Worked on the frontend of Stakify
+
+> Gotta make it look nice
+
+* I want to grow Papagun as a brand, so I made a thread on the PPGN twitter page about dApps
+
+> I'm going to have to be consistant on this
+
+* I wrote a tweet about about fruits on PPGN twitter page
+
+> Sounds silly, but it get's engagement
+
+* Designed some banners with Canva
+
+> Again, improving design skills
+
+* I wrote a thread about XAI
+
+> Very informative, and very interesting
+
+* I replied to people with big followings
+
+> Again, to boost engagement
+
+* I replied to people with GMs on both accounts, PPGN and Biometra
+
+> Good engagement on PPGN and good marketing and engagement on Biometra, getting more followers actually
+
+* I made a video for Biometra big release
+
+> Had fun making the video
+
+* Biometra's Big Release happened today
+
+> Hooray!!! LFG!!!!
+
+* Wrote a tweet about Biometra's big release
+
+> Talked about the new features that Biometra big release has
+
+* Wrote a thread about the different features in Biometra big release
+
+> Gotta explain what's new
+
+* Updated the docs on Biometra
+
+> Gotta keep up to date on the docs
+
+_In summary, everything is going awesome! I am working on my 2 startups, Biometra & Stakify, and now I want to build my brand, Papagun on X and I am applying for jobs to become full time Web3, I must. I am heavily doubling down in the crypto and Web3 space, enjoying the work and the journey. Keep hustling, keep grinding and keep buidling 💪 and enjoy the journey 🌷_
